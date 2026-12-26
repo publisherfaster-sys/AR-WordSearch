@@ -1,0 +1,90 @@
+{
+  "letters": 10799,
+  "cell_sizes_px": [
+    30,
+    34,
+    38,
+    44,
+    50,
+    56
+  ],
+  "accuracy_%": 89.9,
+  "top3_accuracy_%": 93.51,
+  "accuracy_fonts_in_templates_%": 96.5,
+  "accuracy_fonts_not_in_templates_%": 82.42,
+  "accuracy_by_font_%": {
+    "arialbd.ttf": 99.19,
+    "tahomabd.ttf": 91.6,
+    "times.ttf": 97.42,
+    "simpo.ttf": 96.4,
+    "arial.ttf": 98.28,
+    "DUBAI-REGULAR.TTF": 97.58,
+    "DUBAI-BOLD.TTF": 96.21,
+    "cour.ttf": 92.29,
+    "andlso.ttf": 52.73
+  },
+  "errors": 1091,
+  "errors_same_body_wrong_dots": 144,
+  "most_confused_pairs(true,read,count)": [
+    [
+      "\u0645",
+      "\u0647",
+      67
+    ],
+    [
+      "\u064a",
+      "\u062b",
+      60
+    ],
+    [
+      "\u062d",
+      "\u0639",
+      47
+    ],
+    [
+      "\u062f",
+      "\u0637",
+      41
+    ],
+    [
+      "\u062f",
+      "\u062a",
+      40
+    ],
+    [
+      "\u062a",
+      "\u0647",
+      37
+    ],
+    [
+      "\u0630",
+      "\u062b",
+      37
+    ],
+    [
+      "\u062e",
+      "\u063a",
+      36
+    ],
+    [
+      "\u0630",
+      "\u0637",
+      35
+    ],
+    [
+      "\u0631",
+      "\u0648",
+      29
+    ],
+    [
+      "\u0634",
+      "\u062b",
+      27
+    ],
+    [
+      "\u0630",
+      "\u062f",
+      27
+    ]
+  ]
+}

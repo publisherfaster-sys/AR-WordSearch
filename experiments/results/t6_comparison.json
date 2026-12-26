@@ -1,0 +1,258 @@
+{
+  "data/examples/example_1.png": [
+    {
+      "check": "DLT, 4 corners vs getPerspectiveTransform",
+      "difference": 0.0,
+      "limit": 0.01,
+      "unit": "px",
+      "ok": true,
+      "numpy_ms": 0.7,
+      "opencv_ms": 0.02
+    },
+    {
+      "check": "DLT, 144 noisy points vs findHomography",
+      "difference": 0.003601,
+      "limit": 0.5,
+      "unit": "px",
+      "ok": true,
+      "numpy_ms": 2.5,
+      "opencv_ms": 10.43
+    },
+    {
+      "check": "RANSAC, 30% outliers vs findHomography",
+      "difference": 0.003647,
+      "limit": 0.5,
+      "unit": "px",
+      "ok": true,
+      "numpy_ms": 12.1,
+      "opencv_ms": 2.39
+    },
+    {
+      "check": "RANSAC, outliers accepted as inliers",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "points",
+      "ok": true,
+      "numpy_ms": 12.1,
+      "opencv_ms": 2.39
+    },
+    {
+      "check": "warp, mean gray level difference",
+      "difference": 8.1e-05,
+      "limit": 0.5,
+      "unit": "levels",
+      "ok": true,
+      "numpy_ms": 55.8,
+      "opencv_ms": 0.35
+    },
+    {
+      "check": "warp, 99.9th percentile of the difference",
+      "difference": 0.0,
+      "limit": 4,
+      "unit": "levels",
+      "ok": true,
+      "numpy_ms": 55.8,
+      "opencv_ms": 0.35
+    },
+    {
+      "check": "NCC map, max difference",
+      "difference": 7e-06,
+      "limit": 0.001,
+      "unit": "score",
+      "ok": true,
+      "numpy_ms": 809.5,
+      "opencv_ms": 8.0
+    },
+    {
+      "check": "letters read differently with our NCC (12 cells)",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "letters",
+      "ok": true,
+      "numpy_ms": 0,
+      "opencv_ms": 0
+    },
+    {
+      "check": "erosion, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 1.8,
+      "opencv_ms": 0.36
+    },
+    {
+      "check": "dilation, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 1.5,
+      "opencv_ms": 0.29
+    },
+    {
+      "check": "opening, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 3.3,
+      "opencv_ms": 0.55
+    },
+    {
+      "check": "closing, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 3.0,
+      "opencv_ms": 0.59
+    },
+    {
+      "check": "components (4-connected, 100 regions)",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "mismatches",
+      "ok": true,
+      "numpy_ms": 16.8,
+      "opencv_ms": 1.26
+    },
+    {
+      "check": "components (8-connected, 100 regions)",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "mismatches",
+      "ok": true,
+      "numpy_ms": 16.7,
+      "opencv_ms": 0.92
+    }
+  ],
+  "data/examples/example_2.jpg": [
+    {
+      "check": "DLT, 4 corners vs getPerspectiveTransform",
+      "difference": 2e-06,
+      "limit": 0.01,
+      "unit": "px",
+      "ok": true,
+      "numpy_ms": 0.4,
+      "opencv_ms": 0.02
+    },
+    {
+      "check": "DLT, 144 noisy points vs findHomography",
+      "difference": 0.004242,
+      "limit": 0.5,
+      "unit": "px",
+      "ok": true,
+      "numpy_ms": 2.0,
+      "opencv_ms": 0.42
+    },
+    {
+      "check": "RANSAC, 30% outliers vs findHomography",
+      "difference": 0.007363,
+      "limit": 0.5,
+      "unit": "px",
+      "ok": true,
+      "numpy_ms": 11.9,
+      "opencv_ms": 1.3
+    },
+    {
+      "check": "RANSAC, outliers accepted as inliers",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "points",
+      "ok": true,
+      "numpy_ms": 11.9,
+      "opencv_ms": 1.3
+    },
+    {
+      "check": "warp, mean gray level difference",
+      "difference": 0.00013,
+      "limit": 0.5,
+      "unit": "levels",
+      "ok": true,
+      "numpy_ms": 78.6,
+      "opencv_ms": 1.0
+    },
+    {
+      "check": "warp, 99.9th percentile of the difference",
+      "difference": 0.0,
+      "limit": 4,
+      "unit": "levels",
+      "ok": true,
+      "numpy_ms": 78.6,
+      "opencv_ms": 1.0
+    },
+    {
+      "check": "NCC map, max difference",
+      "difference": 9e-06,
+      "limit": 0.001,
+      "unit": "score",
+      "ok": true,
+      "numpy_ms": 1155.9,
+      "opencv_ms": 9.46
+    },
+    {
+      "check": "letters read differently with our NCC (12 cells)",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "letters",
+      "ok": true,
+      "numpy_ms": 0,
+      "opencv_ms": 0
+    },
+    {
+      "check": "erosion, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 2.3,
+      "opencv_ms": 0.39
+    },
+    {
+      "check": "dilation, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 2.1,
+      "opencv_ms": 0.37
+    },
+    {
+      "check": "opening, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 4.2,
+      "opencv_ms": 0.73
+    },
+    {
+      "check": "closing, different pixels",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "pixels",
+      "ok": true,
+      "numpy_ms": 4.1,
+      "opencv_ms": 0.72
+    },
+    {
+      "check": "components (4-connected, 146 regions)",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "mismatches",
+      "ok": true,
+      "numpy_ms": 22.5,
+      "opencv_ms": 1.56
+    },
+    {
+      "check": "components (8-connected, 146 regions)",
+      "difference": 0.0,
+      "limit": 0,
+      "unit": "mismatches",
+      "ok": true,
+      "numpy_ms": 22.4,
+      "opencv_ms": 1.53
+    }
+  ]
+}

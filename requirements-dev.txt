@@ -1,0 +1,4 @@
+-r requirements.txt
+# development only: synthetic test sheets, template generation, unit tests
+pillow>=10.0
+pytest>=7.0

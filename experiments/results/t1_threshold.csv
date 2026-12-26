@@ -1,0 +1,13 @@
+lighting_strength,threshold,detection_rate,letter_accuracy_%
+0.0,otsu,1.0,100.0
+0.0,adaptive,1.0,100.0
+0.0,clahe,1.0,100.0
+0.0,bgnorm,1.0,100.0
+0.5,otsu,1.0,100.0
+0.5,adaptive,1.0,100.0
+0.5,clahe,1.0,100.0
+0.5,bgnorm,1.0,100.0
+0.8,otsu,1.0,89.38
+0.8,adaptive,1.0,100.0
+0.8,clahe,1.0,100.0
+0.8,bgnorm,1.0,100.0

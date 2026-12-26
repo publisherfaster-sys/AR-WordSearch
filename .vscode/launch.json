@@ -1,0 +1,45 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "AR Word Search: camera",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "ar_wordsearch",
+            "args": ["--source", "0", "--words", "words.txt"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "AR Word Search: camera (mirror + debug)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "ar_wordsearch",
+            "args": ["--source", "0", "--words", "words.txt", "--mirror", "--debug"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "AR Word Search: demo video",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "ar_wordsearch",
+            "args": ["--source", "data/synthetic_demo.mp4", "--words", "words.txt", "--loop"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "AR Word Search: instructor examples",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "ar_wordsearch",
+            "args": ["--source", "data/examples", "--words", "data/examples/words.txt", "--hold", "90", "--loop"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

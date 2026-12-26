@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runtime/
+*.zip
+
+# personal notes and the old draft
+report/Interview_Prep_AR_WordSearch.pdf
+report/CV_Project_Report.docx

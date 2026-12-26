@@ -1,0 +1,9 @@
+{
+  "grids": 50,
+  "words": 10,
+  "hidden_paths_not_found": 0,
+  "median_ms": 1.93,
+  "max_ms": 3.71,
+  "frame_budget_ms": 66.7,
+  "mean_paths_per_word": 1.87
+}

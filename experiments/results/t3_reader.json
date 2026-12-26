@@ -1,0 +1,87 @@
+{
+  "scenes": 100,
+  "scenes_without_detection": 1,
+  "letters": 12867,
+  "accuracy_%": 99.72,
+  "top3_accuracy_%": 99.96,
+  "accuracy_fonts_in_templates_%": 99.57,
+  "accuracy_fonts_not_in_templates_%": 99.98,
+  "accuracy_by_cell_size_%": {
+    "22-26px": 99.25,
+    "26-32px": 99.74,
+    "32-40px": 99.96,
+    "40-47px": 100.0
+  },
+  "most_confused_pairs(true,read,count)": [
+    [
+      "Z",
+      "E",
+      7
+    ],
+    [
+      "B",
+      "H",
+      6
+    ],
+    [
+      "U",
+      "L",
+      5
+    ],
+    [
+      "S",
+      "B",
+      5
+    ],
+    [
+      "Y",
+      "X",
+      2
+    ],
+    [
+      "Y",
+      "S",
+      1
+    ],
+    [
+      "V",
+      "X",
+      1
+    ],
+    [
+      "T",
+      "I",
+      1
+    ],
+    [
+      "Y",
+      "A",
+      1
+    ],
+    [
+      "Q",
+      "O",
+      1
+    ],
+    [
+      "S",
+      "H",
+      1
+    ],
+    [
+      "M",
+      "R",
+      1
+    ]
+  ],
+  "mean_confidence_correct": 0.978,
+  "mean_confidence_wrong": 0.931,
+  "second_feature_holes": {
+    "template_matching_only_%": 99.72,
+    "holes_one_sided_w0.03_%": 99.54,
+    "holes_one_sided_w0.06_%": 99.16,
+    "holes_two_sided_w0.03_%": 99.24,
+    "holes_two_sided_w0.06_%": 98.3,
+    "hole_count_correct_%": 94.33
+  }
+}

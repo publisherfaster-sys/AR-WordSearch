@@ -1,0 +1,43 @@
+{
+  "video": "data/synthetic_demo.mp4",
+  "frames": 476,
+  "median_fps": 47.17,
+  "stage_ms_mean": {
+    "pre": 0.41,
+    "detect": 18.11,
+    "draw": 4.4,
+    "read": 56.81,
+    "track": 3.68,
+    "occlusion": 0.92
+  },
+  "full_detection_ratio": 0.2038,
+  "state_frames": {
+    "SEARCH": 43,
+    "LOCK": 4,
+    "READ": 10,
+    "TRACK": 411,
+    "LOST": 8
+  },
+  "searches": 2,
+  "frames_with_sheet": 426,
+  "frames_tracked_with_overlay": 412,
+  "frames_with_hand": 80,
+  "frames_with_hand_still_tracked": 80,
+  "drawn_corner_error_px": {
+    "mean": 1.34,
+    "p95": 2.01,
+    "max": 2.16
+  },
+  "drawn_corner_error_with_hand_px": {
+    "mean": 1.23,
+    "max": 1.56
+  },
+  "tracker_vs_detection_error_px": {
+    "mean": 0.471,
+    "max": 1.755,
+    "samples": 35
+  },
+  "wrong_letters_per_tracked_frame": 0.0,
+  "word_decisions_checked": 3708,
+  "wrong_word_decisions": 0
+}

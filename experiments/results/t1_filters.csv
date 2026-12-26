@@ -1,0 +1,13 @@
+noise,filter,psnr_db,ms_per_frame,detection_rate,letter_accuracy_%
+gaussian sigma=15,none,25.08,0.0,1.0,100.0
+gaussian sigma=15,gaussian,29.45,0.39,1.0,99.93
+gaussian sigma=15,median,27.34,1.91,1.0,96.18
+gaussian sigma=15,bilateral,32.05,5.46,1.0,100.0
+gaussian sigma=30,none,19.09,0.09,1.0,99.65
+gaussian sigma=30,gaussian,26.51,0.27,1.0,99.51
+gaussian sigma=30,median,26.06,1.8,1.0,96.74
+gaussian sigma=30,bilateral,24.43,5.49,1.0,99.58
+salt&pepper 5%,none,18.1,0.1,0.0,0.0
+salt&pepper 5%,gaussian,26.71,0.39,1.0,99.1
+salt&pepper 5%,median,27.7,1.79,1.0,95.35
+salt&pepper 5%,bilateral,18.46,5.63,0.0,0.0
